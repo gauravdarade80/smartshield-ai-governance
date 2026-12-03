@@ -1,2 +1,3 @@
-# smartshield-ai-governance
-AI Governance &amp; Compliance Toolkit — EU AI Act, GDPR DPIA, AAIA &amp; NIST AI RMF Policy-as-Code Prototype.
+artifacts/01-AAIA-EU-AI-Act.md
+artifacts/02-GDPR-DPIA-Summary.md
+artifacts/03-NIST-ISO42001-policy-rules.yaml
